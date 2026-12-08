@@ -43,7 +43,7 @@ jobs:
           pyrefly check 2>&1 | tee -a report.md
 
           echo "## Vulture" >> report.md
-          vulture src vulture_whitelist.py 2>&1 | tee -a report.md
+          vulture src tests vulture_whitelist.py 2>&1 | tee -a report.md
 
           echo "## Bandit" >> report.md
           bandit -r src 2>&1 | tee -a report.md
