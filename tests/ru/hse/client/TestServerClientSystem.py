@@ -43,6 +43,7 @@ class TestServerClientSystem:
 
 
         _wait_port("127.0.0.1", 7000, timeout_s=12)
+        time.sleep(5)
 
         yield "local-server"
 
